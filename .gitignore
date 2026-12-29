@@ -1,0 +1,26 @@
+# Data and feature caches
+data/
+cache_npy/
+*.npy
+*.npz
+*.tar
+*.tar.gz
+*.zip
+*.parquet
+
+# Model weights & Hugging Face cache
+*.safetensors
+*.bin
+*.pt
+*.pth
+hf_cache/
+
+# Python / OS / IDE
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
